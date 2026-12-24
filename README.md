@@ -13,7 +13,7 @@ Before that, at **Corsearch**, I built Python, dbt and BigQuery pipelines for br
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[GeoMonitor](https://github.com/abhinavalungal/geoform-monitor)** · [live demo](https://abhinavalungal.github.io/geoform-monitor/) | Automates follow-up on vessel emission reporting and data-quality errors | JavaScript, Node.js, PostgreSQL, Supabase |
+| **[GeoMonitor](https://github.com/abhinavalungal/geoform-monitor)** | Automates follow-up on vessel emission reporting and data-quality errors | JavaScript, Node.js, PostgreSQL, Supabase |
 | **[GeoFuelEU](https://github.com/abhinavalungal/geofueleu)** | Turns IMOS, DNV and VPS data into one FuelEU compliance view | Python, Pandas, Supabase, JavaScript |
 | **[YouTube Analytics Pipeline](https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline)** | Cloud ETL, querying and dashboards for trending-video data | AWS S3, Glue, Lambda, Athena, QuickSight |
 | **[Retail Sales ETL](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-)** | Cleans and analyses about 10,000 retail orders | Python, SQLAlchemy, SQL Server |
