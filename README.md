@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Abhinav Alungal</h1>
-<h3 align="center">Data Analyst who builds data pipelines and reporting apps</h3>
+<h3 align="center">Data Engineer who builds data pipelines and reporting apps</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhin4v/">LinkedIn</a> ·
