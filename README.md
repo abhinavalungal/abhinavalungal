@@ -44,9 +44,8 @@ Here are some ideas to get you started:
 
 | Project | Description | Technologies / Link |
 |---|---|---|
-| [Maritime Emissions Projects](https://abhinavalungal.github.io/) | Portfolio case studies for GeoMonitor and GeoFuelEU, with redacted product visuals and high-level architecture. | [Open portfolio](https://abhinavalungal.github.io/) |
-| [GeoMonitor](https://github.com/abhinavalungal/geoform-monitor) | Vessel and emissions reporting monitor covering fleet status, PIC monitoring and data-quality workflows. | [Case study](https://abhinavalungal.github.io/#geomonitor) |
-| [GeoFuelEU](https://abhinavalungal.github.io/#fueleu) | Fleet compliance and reporting application using DNV, VPS and IMOS data. | [Case study](https://abhinavalungal.github.io/#fueleu) |
+| [GeoMonitor](https://github.com/abhinavalungal/geoform-monitor) | Vessel and emissions reporting monitor covering fleet status, PIC monitoring and data-quality workflows. | [README](https://github.com/abhinavalungal/geoform-monitor#readme) |
+| [GeoFuelEU](https://github.com/abhinavalungal/geofueleu) | Fleet compliance and reporting application using DNV, VPS and IMOS data. | [README](https://github.com/abhinavalungal/geofueleu#readme) |
 | [Retail Sales ETL & Analytics](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-) | End-to-end ETL and analytics workflow on 50K+ retail records. | Python, Pandas, SQLAlchemy, SQL Server |
 | [YouTube Analytics Data Engineering Pipeline](https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline) | Cloud-based pipeline analyzing YouTube trending video data with automated ETL, querying and dashboards. | Python, AWS S3, Glue, Lambda, Athena, QuickSight |
 
