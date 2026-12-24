@@ -2,7 +2,6 @@
 <h3 align="center">Data Analyst who builds data pipelines and reporting apps</h3>
 
 <p align="center">
-  <a href="https://abhinavalungal.github.io/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/abhin4v/">LinkedIn</a> ·
   <a href="mailto:alungalabhinav004@gmail.com">Email</a>
 </p>
