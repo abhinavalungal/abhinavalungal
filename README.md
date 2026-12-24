@@ -41,8 +41,14 @@ Here are some ideas to get you started:
 ---
 
 ### 🚀 Featured Projects
-| Project Name      | Description                                     | Tech Stack         |
-|-------------------|-------------------------------------------------|--------------------|
+
+| Project | Description | Case study |
+|---|---|---|
+| [Maritime Emissions Projects](https://abhinavalungal.github.io/) | GeoMonitor vessel tracking and FuelEU regulatory reporting automation. | [Portfolio website](https://abhinavalungal.github.io/) |
+| [GeoMonitor](https://github.com/abhinavalungal/geoform-monitor) | Vessel and emissions reporting monitor with fleet grouping, PIC ownership, status follow-up and data-quality workflows. | [Case study](https://abhinavalungal.github.io/#geomonitor) |
+| [FuelEU Reporting Tool](https://abhinavalungal.github.io/#fueleu) | Consolidates DNV, VPS and IMOS data into quarterly and annual reporting views. | [Case study](https://abhinavalungal.github.io/#fueleu) |
+
+-------------------|-------------------------------------------------|--------------------|
 | [Retail Sales ETL & Analytics](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-) | End-to-end ETL and analytics workflow on 50K+ retail records. | Python (Pandas, SQLAlchemy), SQL Server |
 | [YouTube Analytics Data Engineering Pipeline](https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline) | Cloud-based pipeline analyzing YouTube trending video data with automated ETL, querying, and dashboards. | Python, AWS (S3, Glue, Lambda, Athena, QuickSight) |
 
