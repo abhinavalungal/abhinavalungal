@@ -29,15 +29,17 @@ At **GeoServe**, I work in the maritime domain on data integration, data quality
 
 ## More projects
 
-| Project | What it does |
-|---|---|
-| **[YouTube Analytics Pipeline](https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline)** | Turns raw CSV and JSON in S3 into partitioned Parquet, ready for SQL and dashboards.<br><sub>AWS S3, Glue, Lambda, Athena, PySpark · Code: public</sub> |
-| **[EUA Report](https://github.com/abhinavalungal/eua-report)** | An API that replaces a manual Excel report: reads from SQL, transforms, checks and returns the result. Working prototype on sample data.<br><sub>Python, FastAPI, SQL, Docker · Code: private, design explained</sub> |
-| **[GeoFuelEU](https://github.com/abhinavalungal/geofueleu)** | A daily pipeline that brings three data sources into one reporting app. I worked on the app and its reporting, and helped consolidate the data.<br><sub>Python, pandas, PostgreSQL, JavaScript · Code: private, design explained</sub> |
-| **[GeoMonitor](https://github.com/abhinavalungal/geoform-monitor)** | Scheduled API syncs, data quality tracking and dashboards for an operations team. I shaped the main views, built three features and contributed to the sync and validation.<br><sub>JavaScript, Node.js, PostgreSQL · Code: partly public</sub> |
-| **[K.R.1.S](https://github.com/abhinavalungal/kris-assistant)** | A chat assistant that answers questions from a company's own records. Freelance project, built from database to chat window.<br><sub>Node.js, PostgreSQL, language model API · Code: private, design explained</sub> |
-| **[Report Autopilot](https://github.com/abhinavalungal/autopilot)** | A browser tool that checks incoming reports, approves the clean ones and stops when something is wrong.<br><sub>JavaScript · Code: public</sub> |
-| **[Retail Sales Pipeline](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-)** | Cleans retail orders and loads a SQL Server star schema. 23 automated tests.<br><sub>Python, T-SQL, Docker · Code: public</sub> |
+<p align="center">
+<a href="https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline"><img src="assets/tile-youtube.png" width="400" alt="YouTube Analytics Pipeline: S3, then Glue and Lambda, then Athena, then QuickSight"></a>
+<a href="https://github.com/abhinavalungal/eua-report"><img src="assets/tile-eua.png" width="400" alt="EUA Report: noon reports, then FastAPI, then calculation, then report"></a>
+<a href="https://github.com/abhinavalungal/geofueleu"><img src="assets/tile-geofueleu.png" width="400" alt="GeoFuelEU: turns IMOS, DNV and VPS data into one FuelEU compliance view"></a>
+<a href="https://github.com/abhinavalungal/geoform-monitor"><img src="assets/tile-geomonitor.png" width="400" alt="GeoMonitor: tracks vessel reporting, data errors, handovers, regulatory status and deliverables"></a>
+<a href="https://github.com/abhinavalungal/kris-assistant"><img src="assets/tile-kris.png" width="400" alt="K.R.1.S: answers fleet emissions questions from records, with charts and maps"></a>
+<a href="https://github.com/abhinavalungal/autopilot"><img src="assets/tile-autopilot.png" width="400" alt="Report Autopilot: checks and approves vessel reports, and stops when something is wrong"></a>
+<a href="https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-"><img src="assets/tile-retail.png" width="400" alt="Retail Sales ETL: orders.csv, then pandas, then SQL Server, then SQL analysis"></a>
+</p>
+
+**Where the code is:** YouTube Analytics, Report Autopilot and Retail Sales are public, and GeoMonitor is partly public. EUA Report, GeoFuelEU and K.R.1.S are private, so their pages explain the design. K.R.1.S was a freelance project.
 
 ## Tools
 
