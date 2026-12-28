@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/hero-small.png"><img src="assets/hero.png" width="100%" alt="Abhinav Alungal, Data Engineer who builds data pipelines and reporting apps, with screenshots of GeoFuelEU and GeoMonitor"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-small.png"><img src="assets/hero.png" width="100%" alt="Abhinav Alungal, Data Engineer. I turn inconsistent data into reliable, analytics-ready datasets. Diagram: CSV files, JSON and REST APIs are cleaned and checked, bad rows are set aside with the reason, and the rest goes to a warehouse and reports."></picture>
 </p>
 
 <p align="center">
@@ -7,23 +7,40 @@
 <a href="mailto:alungalabhinav004@gmail.com"><img src="assets/btn-email.png" width="400" alt="Email"></a>
 </p>
 
-At **Geoserve** I work on maritime emissions software: following up vessel reporting and FuelEU compliance.
-Before that, at **Corsearch**, I built Python, dbt and BigQuery pipelines for brand-protection analysis across APAC.
+I build data pipelines that turn inconsistent operational data into reliable, analytics-ready datasets. My work covers API ingestion, incremental processing, data quality, dimensional modelling and automated reporting.
 
-### Featured projects
+At **GeoServe**, I work in the maritime domain on data integration, data quality and reporting systems. Previously at **Corsearch**, I built Python, dbt and BigQuery pipelines supporting brand-protection analytics across APAC.
+
+## Featured project: RawToReady
+
+**One PySpark and Delta Lake pipeline for clients who all send their data differently.** Adding a client means adding configuration, not writing another script.
+
+<a href="https://github.com/abhinavalungal/raw-to-ready"><img src="assets/rawtoready.png" width="100%" alt="RawToReady dashboard: 72 raw rows from four sources, with 5 repeats dropped, 10 rows held back with the reason, and 20 voyages ready to report"></a>
+
+| What it does | See the code |
+|---|---|
+| **Incremental processing:** reads only new rows, keeps the latest version and merges it, so a late old record never overwrites a newer one | [`silver.py`](https://github.com/abhinavalungal/raw-to-ready/blob/main/src/lakehouse/layers/silver.py) |
+| **Data quality:** 31 checks across four sources, and every rejected row is kept with the reasons it failed | [`validator.py`](https://github.com/abhinavalungal/raw-to-ready/blob/main/src/lakehouse/quality/validator.py) |
+| **API ingestion:** pagination, authentication, and retries that respect the server's wait time | [`rest_api.py`](https://github.com/abhinavalungal/raw-to-ready/blob/main/src/lakehouse/sources/rest_api.py) |
+| **Dimensional modelling:** fact, dimension and report tables written in SQL | [`sql/gold`](https://github.com/abhinavalungal/raw-to-ready/tree/main/sql/gold) |
+| **Testing:** 51 automated tests, run on every push to main | [`tests`](https://github.com/abhinavalungal/raw-to-ready/tree/main/tests) · [CI runs](https://github.com/abhinavalungal/raw-to-ready/actions) |
+
+*A personal project with made-up data. It runs locally on Spark; the Databricks notebooks have not been run on a live workspace yet.*
+
+## More projects
+
+| Project | What it does | Built with | Code |
+|---|---|---|---|
+| **[YouTube Analytics Pipeline](https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline)** | Turns raw CSV and JSON in S3 into partitioned Parquet, ready for SQL and dashboards | AWS S3, Glue, Lambda, Athena, PySpark | Public |
+| **[EUA Report](https://github.com/abhinavalungal/eua-report)** | An API that replaces a manual Excel report: reads from SQL, transforms, checks and returns the result. Working prototype on sample data | Python, FastAPI, SQL, Docker | Private, design explained |
+| **[GeoFuelEU](https://github.com/abhinavalungal/geofueleu)** | A daily pipeline that brings three data sources into one reporting app. I worked on the app and its reporting, and helped consolidate the data | Python, pandas, PostgreSQL, JavaScript | Private, design explained |
+| **[GeoMonitor](https://github.com/abhinavalungal/geoform-monitor)** | Scheduled API syncs, data quality tracking and dashboards for an operations team. I shaped the main views, built three features and contributed to the sync and validation | JavaScript, Node.js, PostgreSQL | Partly public |
+| **[K.R.1.S](https://github.com/abhinavalungal/kris-assistant)** | A chat assistant that answers questions from a company's own records. Freelance project, built from database to chat window | Node.js, PostgreSQL, language model API | Private, design explained |
+| **[Report Autopilot](https://github.com/abhinavalungal/autopilot)** | A browser tool that checks incoming reports, approves the clean ones and stops when something is wrong | JavaScript | Public |
+| **[Retail Sales Pipeline](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-)** | Cleans retail orders and loads a SQL Server star schema. 23 automated tests | Python, T-SQL, Docker | Public |
+
+## Tools
 
 <p align="center">
-<a href="https://github.com/abhinavalungal/geoform-monitor"><img src="assets/tile-geomonitor.png" width="400" alt="GeoMonitor: Tracks vessel reporting, data errors, handovers, regulatory status and deliverables. Built with JavaScript, Node.js, PostgreSQL, Supabase."></a>
-<a href="https://github.com/abhinavalungal/geofueleu"><img src="assets/tile-geofueleu.png" width="400" alt="GeoFuelEU: Turns IMOS, DNV and VPS data into one FuelEU compliance view. Built with Python, Pandas, Supabase, JavaScript."></a>
-<a href="https://github.com/abhinavalungal/autopilot"><img src="assets/tile-autopilot.png" width="400" alt="Report Autopilot: Checks and approves vessel reports, and stops when something is wrong. Built with JavaScript, browser bookmarklets."></a>
-<a href="https://github.com/abhinavalungal/kris-assistant"><img src="assets/tile-kris.png" width="400" alt="K.R.1.S: Answers fleet emissions questions from records, with charts and maps. Built with JavaScript, Node.js, PostgreSQL, language model tools."></a>
-<a href="https://github.com/abhinavalungal/eua-report"><img src="assets/tile-eua.png" width="400" alt="EUA Report: FastAPI and SQL Data Pipeline for Automated Emissions Reporting. Built with Python, FastAPI, SQL."></a>
-<a href="https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline"><img src="assets/tile-youtube.png" width="400" alt="YouTube Analytics Pipeline: Cloud ETL, querying and dashboards for trending-video data. Built with AWS S3, Glue, Lambda, Athena, QuickSight."></a>
-<a href="https://github.com/abhinavalungal/raw-to-ready"><img src="assets/tile-rawtoready.png" width="400" alt="RawToReady: Turns voyage data from different clients into one emissions report. Built with Python, PySpark, Delta Lake, Spark SQL."></a>
-</p>
-
-### Tools
-
-<p align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/tools-small.png"><img src="assets/tools.png" width="100%" alt="Data: Python, SQL, Pandas, dbt, BigQuery, PostgreSQL, SQL Server, Spark. Apps and cloud: JavaScript, Node.js, Supabase, Netlify, AWS, GCP. Reporting: Power BI, Excel."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/tools-small.png"><img src="assets/tools.png" width="100%" alt="Data: Python, SQL, PySpark, Delta Lake, dbt, Pandas. Databases and cloud: SQL Server, PostgreSQL, BigQuery, AWS, GCP. Build and test: FastAPI, Docker, pytest, GitHub Actions. Reporting and apps: Power BI, Excel, JavaScript, Node.js, Supabase, Netlify."></picture>
 </p>
