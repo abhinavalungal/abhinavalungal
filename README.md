@@ -17,29 +17,19 @@ At **GeoServe**, I work in the maritime domain on data integration, data quality
 
 <a href="https://github.com/abhinavalungal/raw-to-ready"><img src="assets/rawtoready.png" width="100%" alt="RawToReady dashboard: 72 raw rows from four sources, with 5 repeats dropped, 10 rows held back with the reason, and 20 voyages ready to report"></a>
 
-| What it does | See the code |
-|---|---|
-| **Incremental processing:** reads only new rows, keeps the latest version and merges it, so a late old record never overwrites a newer one | [`silver.py`](https://github.com/abhinavalungal/raw-to-ready/blob/main/src/lakehouse/layers/silver.py) |
-| **Data quality:** 31 checks across four sources, and every rejected row is kept with the reasons it failed | [`validator.py`](https://github.com/abhinavalungal/raw-to-ready/blob/main/src/lakehouse/quality/validator.py) |
-| **API ingestion:** pagination, authentication, and retries that respect the server's wait time | [`rest_api.py`](https://github.com/abhinavalungal/raw-to-ready/blob/main/src/lakehouse/sources/rest_api.py) |
-| **Dimensional modelling:** fact, dimension and report tables written in SQL | [`sql/gold`](https://github.com/abhinavalungal/raw-to-ready/tree/main/sql/gold) |
-| **Testing:** 51 automated tests, run on every push to main | [`tests`](https://github.com/abhinavalungal/raw-to-ready/tree/main/tests) · [CI runs](https://github.com/abhinavalungal/raw-to-ready/actions) |
-
-*A personal project with made-up data. It runs locally on Spark; the Databricks notebooks have not been run on a live workspace yet.*
-
 ## More projects
 
 <p align="center">
+<a href="https://github.com/abhinavalungal/eua-report"><img src="assets/tile-eua.png" width="400" alt="EUA Report: FastAPI and SQL service that replaces a manual Excel report, shown by one API request and the finished report it returns"></a>
+<a href="https://github.com/abhinavalungal/geofueleu"><img src="assets/tile-geofueleu.png" width="400" alt="GeoFuelEU: Pipeline that brings three data sources into one reporting app"></a>
+<a href="https://github.com/abhinavalungal/geoform-monitor"><img src="assets/tile-geomonitor.png" width="400" alt="GeoMonitor: scheduled API syncs, data quality tracking and dashboards for an operations team"></a>
+<a href="https://github.com/abhinavalungal/kris-assistant"><img src="assets/tile-kris.png" width="400" alt="K.R.1.S: answers plain questions from a company's own database, with charts and maps"></a>
+<a href="https://github.com/abhinavalungal/autopilot"><img src="assets/tile-autopilot.png" width="400" alt="Report Autopilot: checks and approves incoming reports, and stops when something is wrong"></a>
+<a href="https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-"><img src="assets/tile-retail.png" width="400" alt="Retail Sales ETL: tested Python pipeline that checks retail orders and loads them into a SQL Server star schema. 9,994 orders read, 9,487 loaded, 507 set aside"></a>
 <a href="https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline"><img src="assets/tile-youtube.png" width="400" alt="YouTube Analytics Pipeline: S3, then Glue and Lambda, then Athena, then QuickSight"></a>
-<a href="https://github.com/abhinavalungal/eua-report"><img src="assets/tile-eua.png" width="400" alt="EUA Report: noon reports, then FastAPI, then calculation, then report"></a>
-<a href="https://github.com/abhinavalungal/geofueleu"><img src="assets/tile-geofueleu.png" width="400" alt="GeoFuelEU: turns IMOS, DNV and VPS data into one FuelEU compliance view"></a>
-<a href="https://github.com/abhinavalungal/geoform-monitor"><img src="assets/tile-geomonitor.png" width="400" alt="GeoMonitor: tracks vessel reporting, data errors, handovers, regulatory status and deliverables"></a>
-<a href="https://github.com/abhinavalungal/kris-assistant"><img src="assets/tile-kris.png" width="400" alt="K.R.1.S: answers fleet emissions questions from records, with charts and maps"></a>
-<a href="https://github.com/abhinavalungal/autopilot"><img src="assets/tile-autopilot.png" width="400" alt="Report Autopilot: checks and approves vessel reports, and stops when something is wrong"></a>
-<a href="https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-"><img src="assets/tile-retail.png" width="400" alt="Retail Sales ETL: orders.csv, then pandas, then SQL Server, then SQL analysis"></a>
 </p>
 
-**Where the code is:** YouTube Analytics, Report Autopilot and Retail Sales are public, and GeoMonitor is partly public. EUA Report, GeoFuelEU and K.R.1.S are private, so their pages explain the design. K.R.1.S was a freelance project.
+**Where the code is:** Retail Sales, Report Autopilot and YouTube Analytics are public, and GeoMonitor is partly public. EUA Report, GeoFuelEU and K.R.1.S are private, so their pages explain the design. K.R.1.S was a freelance project.
 
 ## Tools
 
