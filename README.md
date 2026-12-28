@@ -29,15 +29,15 @@ At **GeoServe**, I work in the maritime domain on data integration, data quality
 
 ## More projects
 
-| Project | What it does | Built with | Code |
-|---|---|---|---|
-| **[YouTube Analytics Pipeline](https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline)** | Turns raw CSV and JSON in S3 into partitioned Parquet, ready for SQL and dashboards | AWS S3, Glue, Lambda, Athena, PySpark | Public |
-| **[EUA Report](https://github.com/abhinavalungal/eua-report)** | An API that replaces a manual Excel report: reads from SQL, transforms, checks and returns the result. Working prototype on sample data | Python, FastAPI, SQL, Docker | Private, design explained |
-| **[GeoFuelEU](https://github.com/abhinavalungal/geofueleu)** | A daily pipeline that brings three data sources into one reporting app. I worked on the app and its reporting, and helped consolidate the data | Python, pandas, PostgreSQL, JavaScript | Private, design explained |
-| **[GeoMonitor](https://github.com/abhinavalungal/geoform-monitor)** | Scheduled API syncs, data quality tracking and dashboards for an operations team. I shaped the main views, built three features and contributed to the sync and validation | JavaScript, Node.js, PostgreSQL | Partly public |
-| **[K.R.1.S](https://github.com/abhinavalungal/kris-assistant)** | A chat assistant that answers questions from a company's own records. Freelance project, built from database to chat window | Node.js, PostgreSQL, language model API | Private, design explained |
-| **[Report Autopilot](https://github.com/abhinavalungal/autopilot)** | A browser tool that checks incoming reports, approves the clean ones and stops when something is wrong | JavaScript | Public |
-| **[Retail Sales Pipeline](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-)** | Cleans retail orders and loads a SQL Server star schema. 23 automated tests | Python, T-SQL, Docker | Public |
+| Project | What it does |
+|---|---|
+| **[YouTube Analytics Pipeline](https://github.com/abhinavalungal/YouTube-Analytics-Data-Engineering-Pipeline)** | Turns raw CSV and JSON in S3 into partitioned Parquet, ready for SQL and dashboards.<br><sub>AWS S3, Glue, Lambda, Athena, PySpark · Code: public</sub> |
+| **[EUA Report](https://github.com/abhinavalungal/eua-report)** | An API that replaces a manual Excel report: reads from SQL, transforms, checks and returns the result. Working prototype on sample data.<br><sub>Python, FastAPI, SQL, Docker · Code: private, design explained</sub> |
+| **[GeoFuelEU](https://github.com/abhinavalungal/geofueleu)** | A daily pipeline that brings three data sources into one reporting app. I worked on the app and its reporting, and helped consolidate the data.<br><sub>Python, pandas, PostgreSQL, JavaScript · Code: private, design explained</sub> |
+| **[GeoMonitor](https://github.com/abhinavalungal/geoform-monitor)** | Scheduled API syncs, data quality tracking and dashboards for an operations team. I shaped the main views, built three features and contributed to the sync and validation.<br><sub>JavaScript, Node.js, PostgreSQL · Code: partly public</sub> |
+| **[K.R.1.S](https://github.com/abhinavalungal/kris-assistant)** | A chat assistant that answers questions from a company's own records. Freelance project, built from database to chat window.<br><sub>Node.js, PostgreSQL, language model API · Code: private, design explained</sub> |
+| **[Report Autopilot](https://github.com/abhinavalungal/autopilot)** | A browser tool that checks incoming reports, approves the clean ones and stops when something is wrong.<br><sub>JavaScript · Code: public</sub> |
+| **[Retail Sales Pipeline](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-)** | Cleans retail orders and loads a SQL Server star schema. 23 automated tests.<br><sub>Python, T-SQL, Docker · Code: public</sub> |
 
 ## Tools
 
