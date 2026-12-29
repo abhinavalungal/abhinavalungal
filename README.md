@@ -11,6 +11,12 @@ I build data pipelines that turn inconsistent operational data into reliable, an
 
 At **GeoServe**, I work in the maritime domain on data integration, data quality and reporting systems. Previously at **Corsearch**, I built Python, dbt and BigQuery pipelines supporting brand-protection analytics across APAC.
 
+## Results
+
+- **GeoMonitor**, used by GeoServe's emission team: I contributed to this tracker, which refreshes vessel reports three times a day and data-quality errors every hour. Backed by 58 automated tests.
+- **RawToReady:** 31 data-quality checks across four sources, with [51 passing tests](https://github.com/abhinavalungal/raw-to-ready/actions/runs/52351338327).
+- **Retail Sales:** 9,994 orders read, 9,487 loaded and 507 set aside with reasons. Loading the same file again [changes nothing](https://github.com/abhinavalungal/Retail-Sales-ETL-Analytics-Project-/actions/runs/52333364221).
+
 ## Featured project: RawToReady
 
 **One PySpark and Delta Lake pipeline for clients who all send their data differently.** Adding a client means adding configuration, not writing another script.
