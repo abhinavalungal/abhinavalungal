@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/abhin4v/"><img src="assets/btn-linkedin.png" width="400" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/abh1knows/"><img src="assets/btn-linkedin.png" width="400" alt="LinkedIn"></a>
 <a href="mailto:alungalabhinav004@gmail.com"><img src="assets/btn-email.png" width="400" alt="Email"></a>
 </p>
 
