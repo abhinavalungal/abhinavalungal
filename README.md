@@ -1,10 +1,10 @@
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/hero-small.png"><img src="assets/hero.png" width="100%" alt="Abhinav Alungal, Data Engineer. I turn inconsistent data into reliable, analytics-ready datasets. Diagram: CSV files, JSON and REST APIs are cleaned and checked, bad rows are set aside with the reason, and the rest goes to a warehouse and reports."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-small.png"><img src="assets/hero.png" width="100%" alt="Abhinav Alungal, Data Engineer. Pipelines, data quality and reporting for maritime and brand-protection data."></picture>
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/abh1knows/"><img src="assets/btn-linkedin.png" width="400" alt="LinkedIn"></a>
-<a href="mailto:alungalabhinav004@gmail.com"><img src="assets/btn-email.png" width="400" alt="Email"></a>
+<a href="https://www.linkedin.com/in/abh1knows/"><img src="assets/btn-linkedin.png" width="420" alt="LinkedIn"></a>
+<a href="mailto:alungalabhinav004@gmail.com"><img src="assets/btn-email.png" width="420" alt="Email"></a>
 </p>
 
 I build data pipelines that turn inconsistent operational data into reliable, analytics-ready datasets. My work covers API ingestion, incremental processing, data quality, dimensional modelling and automated reporting.
