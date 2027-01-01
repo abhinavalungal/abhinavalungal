@@ -15,7 +15,7 @@ At **GeoServe**, I work in the maritime domain on data integration, data quality
 
 **One PySpark and Delta Lake pipeline for clients who all send their data differently.** Adding a client means adding configuration, not writing another script.
 
-<a href="https://github.com/abhinavalungal/raw-to-ready"><img src="assets/rawtoready.png" width="100%" alt="RawToReady dashboard: 72 raw rows from four sources, with 5 repeats dropped, 10 rows held back with the reason, and 20 voyages ready to report"></a>
+<a href="https://github.com/abhinavalungal/raw-to-ready"><picture><source media="(max-width: 600px)" srcset="assets/rawtoready-small.png"><img src="assets/rawtoready.png" width="100%" alt="RawToReady dashboard: 72 raw rows in, 20 voyages ready to report. Files and an API go through PySpark and Delta Lake to reports"></picture></a>
 
 ## More projects
 
